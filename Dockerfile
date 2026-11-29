@@ -23,4 +23,7 @@ ENV ASPNETCORE_HTTP_PORTS=8080
 
 EXPOSE 8080
 
+# Run as the non-root user provided by the .NET base image instead of root.
+USER app
+
 ENTRYPOINT ["dotnet", "shareway-trip-execution-service.dll"]
